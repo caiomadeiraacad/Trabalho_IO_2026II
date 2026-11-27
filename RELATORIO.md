@@ -2,7 +2,9 @@
 
 **Integrantes:** Caio Madeira, João Guilherme Sperb e Vitor Venturini
 
-**Repositório:** https://github.com/caiomadeiraacad/sisop/tree/main
+**Repositório:** https://github.com/caiomadeiraacad/Trabalho_IO_2026II/tree/main 
+
+(ANTIGO) https://github.com/caiomadeiraacad/sisop/tree/main
 
 ## 0. Resumo
 
