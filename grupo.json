@@ -1,0 +1,12 @@
+{
+  "integrantes": [
+    {"nome": "Nome Completo do Integrante 1"},
+    {"nome": "Nome Completo do Integrante 2"},
+    {"nome": "Nome Completo do Integrante 3"}
+  ],
+  "repositorio": "https://github.com/usuario/nome-do-repositorio",
+  "modulos": ["M1", "M6"],
+  "integracao": false,
+  "bonus_flash": false,
+  "observacoes": "Análises extras (fora dos resultados oficiais) em extras/; hipóteses registradas antes da execução em HIPOTESES.md."
+}
